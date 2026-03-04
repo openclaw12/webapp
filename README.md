@@ -54,3 +54,7 @@ Automatically deployed on git push to main via GitHub Actions → Vercel.
 - **Styling:** Tailwind CSS
 - **Testing:** Jest + React Testing Library
 - **HTTP:** Axios
+
+## CI/CD Test
+
+Pipeline test commit on Tue Mar  3 09:12:01 PM EST 2026
